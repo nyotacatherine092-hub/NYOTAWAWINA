@@ -1,0 +1,68 @@
+body {
+    font-family: Bookman Old Style, sans-serif;
+    background-image: url(Images/juresse.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-image: url(Images/dopa.jpg);
+    color: #fb911f;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    margin: 0 15px;
+    color: #fb91f;
+    text-decoration: none;
+
+}
+nav a:hover{
+    color: white;
+    border-bottom: 2px solid #fb911f;
+}
+
+main {
+    padding: 20px;
+}
+
+.menu .item {
+    border: 1px solid red;
+    padding: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu .item img {
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+}
+
+.menu .item p {
+    flex-grow: 1;
+    font-family: Arial;
+    color: black;
+}
+
+button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    position: justifie;
+    margin: 20;
+    padding: 20;
+    counter-increment: none;
+
+.menu {
+  display: flex;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0;
+}
